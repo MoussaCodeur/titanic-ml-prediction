@@ -1,0 +1,26 @@
+# ============================================================================
+# DÉPENDANCES PYTHON POUR LE PROJET MACHINE LEARNING TITANIC
+# ============================================================================
+# Installation: pip install -r requirements.txt
+# ============================================================================
+
+# Manipulation de données
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Suivi des expériences
+mlflow>=2.8.0
+
+# Outils supplémentaires
+scipy>=1.11.0
+
+# Jupyter (optionnel, pour l'analyse interactive)
+jupyter>=1.0.0
+ipython>=8.12.0

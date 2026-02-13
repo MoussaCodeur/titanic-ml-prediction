@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Smile/Desktop/Machine learning techniques/titanic_ml_project/mlruns/1/models/m-08d77ece850543f5a458afeb8eff5a49/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-08d77ece850543f5a458afeb8eff5a49
+model_size_bytes: 127818
+model_uuid: m-08d77ece850543f5a458afeb8eff5a49
+prompts: null
+run_id: 596886c3507d428f91017e5ddde46d39
+utc_time_created: '2026-02-13 19:01:36.653628'
